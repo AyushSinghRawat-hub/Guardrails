@@ -56,6 +56,7 @@ Run `apt remove foo`."""
         "````markdown\n```\n# comment\n```\n````",
         "```\n~~~\n# comment\n```",
         "```text\n    ```\n# comment\n```",
+        "```text\n```python\n# comment\n```",
         "```inline code```",
     ],
     ids=[
@@ -64,6 +65,7 @@ Run `apt remove foo`."""
         "shorter-fence-inside",
         "other-fence-inside",
         "indented-fence-inside",
+        "fence-with-text-inside",
         "inline-code",
     ],
 )
